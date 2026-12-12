@@ -1,0 +1,29 @@
+pair,mode,features,AUC,n_pos,n_neg
+COMPASS vs N1,raw,length only,0.7316548804780877,4000,502
+COMPASS vs N1,raw,composition only,0.729160607569721,4000,502
+COMPASS vs N1,raw,length + charge + hydrophobicity,0.7645617529880478,4000,502
+COMPASS vs N1,raw,all features,0.7872903386454183,4000,502
+COMPASS vs N1,length-matched,length only,0.7314205677290838,4000,502
+COMPASS vs N1,length-matched,composition only,0.7303999003984063,4000,502
+COMPASS vs N1,length-matched,length + charge + hydrophobicity,0.764362798804781,4000,502
+COMPASS vs N1,length-matched,all features,0.7862953187250996,4000,502
+COMPASS vs N2,raw,length only,0.8442259687500001,4000,4000
+COMPASS vs N2,raw,composition only,0.882695,4000,4000
+COMPASS vs N2,raw,length + charge + hydrophobicity,0.8803945,4000,4000
+COMPASS vs N2,raw,all features,0.9435870625000001,4000,4000
+COMPASS vs N2,length-matched,length only,0.7649639646171694,4000,1724
+COMPASS vs N2,length-matched,composition only,0.8638960266821345,4000,1724
+COMPASS vs N2,length-matched,length + charge + hydrophobicity,0.8059492459396752,4000,1724
+COMPASS vs N2,length-matched,all features,0.9162060614849188,4000,1724
+Extension vs N1,raw,length only,0.9954305278884463,4000,502
+Extension vs N1,raw,composition only,0.9442026892430279,4000,502
+Extension vs N1,raw,length + charge + hydrophobicity,0.9962310756972111,4000,502
+Extension vs N1,raw,all features,0.9975408366533864,4000,502
+Extension vs N2,raw,length only,0.6569003437500001,4000,4000
+Extension vs N2,raw,composition only,0.9540863750000002,4000,4000
+Extension vs N2,raw,length + charge + hydrophobicity,0.8903255000000001,4000,4000
+Extension vs N2,raw,all features,0.9597415625,4000,4000
+Extension vs N2,length-matched,length only,0.5992527120315583,4000,2535
+Extension vs N2,length-matched,composition only,0.9506222879684418,4000,2535
+Extension vs N2,length-matched,length + charge + hydrophobicity,0.8924229783037475,4000,2535
+Extension vs N2,length-matched,all features,0.9559375739644971,4000,2535

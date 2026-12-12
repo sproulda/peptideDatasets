@@ -1,0 +1,7 @@
+set,raw_records,empty_sequences,duplicate_rows,nonstandard_sequences,outside_length_range,valid_rows,valid_unique_sequences
+COMPASS,75380,0,0,2496,41905,31803,31803
+P2,2603,0,0,0,0,2603,2603
+P3,6144,0,0,0,0,6144,6144
+P4,39,0,0,0,0,39,39
+N1,2470,0,0,0,352,2118,2118
+N2,17693,0,0,0,0,17693,17693

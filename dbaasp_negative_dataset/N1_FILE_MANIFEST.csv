@@ -1,0 +1,23 @@
+step,file,rows,description
+1,N1_DBAASP/N1_step01_dbaasp_monomer_ids.csv,24867,All DBAASP monomer peptide IDs with a sequence at time of run
+3,N1_DBAASP/N1_step03_checkpoint_audit.csv,6,Checkpoint completeness
+3,N1_DBAASP/N1_step03_measurements_raw.csv,139030,"Every MIC measurement as stored, before any conversion"
+4,N1_DBAASP/N1_step04_field_audit.csv,8,How the activity/concentration/unit fields look
+4,N1_DBAASP/N1_step04_field_disagreements_sample.csv,2000,Rows where activity and concentration numbers differ (first 2000)
+5,N1_DBAASP/N1_step05_conversion_status_by_unit.csv,4,Conversion outcome per original unit
+5,N1_DBAASP/N1_step05_converted_scale_check.csv,2,Distribution of converted MIC by original unit kind
+5,N1_DBAASP/N1_step05_measurements_converted.csv,139030,"Every measurement with parsed value, relation, MW and MIC in ug/mL"
+5,N1_DBAASP/N1_step05_worked_examples.csv,3,3 random uM->ug/mL conversions to verify by hand
+6,N1_DBAASP/N1_step06_measurement_class_counts.csv,6,Measurement classes by relation sign
+6,N1_DBAASP/N1_step06_measurements_classified.csv,139030,Converted measurements with measurement_class
+7,N1_DBAASP/N1_step07_species_MIC_summary_ug_ml.csv,120318,"Per (peptide record, species) min/max MIC in ug/mL and class"
+7,N1_DBAASP/N1_step07_peptide_classifications.csv,19709,Per DBAASP record classification and counts
+7,N1_DBAASP/N1_step07_sequence_classifications_unfiltered.csv,15909,Per sequence classification with reason (no filters applied)
+8,N1_DBAASP/N1_step08_threshold_sensitivity.csv,9,Final N1 size under alternative rules
+9,N1_DBAASP/N1_step09_filter_waterfall.csv,11,Sequence counts at every filtering stage
+9,N1_DBAASP/N1_step09_excluded_nonstandard.csv,88,Inactive sequences removed for non-standard residues
+9,N1_DBAASP/N1_step09_excluded_length.csv,251,Standard inactive sequences outside 10-100 aa
+9,N1_DBAASP/N1_step09_excluded_COMPASS_exact_matches.csv,1429,10-100 aa inactive sequences identical to a COMPASS sequence
+10,final/N1_final_10_100.csv,502,"FINAL N1: standard aa, 10-100, unique, no COMPASS exact match"
+10,final/N1_final_all_lengths.csv,575,"N1 without length filter (standard aa, unique, no COMPASS match)"
+10,final/N1_10_100_including_COMPASS_matches.csv,1931,10-100 aa N1 before COMPASS exclusion (in_COMPASS flag)

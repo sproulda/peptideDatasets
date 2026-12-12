@@ -1,0 +1,20 @@
+type,term
+keyword (exact),amphibian defense peptide
+keyword (exact),antibiotic
+keyword (exact),antimicrobial
+keyword (exact),antiviral protein
+keyword (exact),bacteriocin
+keyword (exact),cytolysis
+keyword (exact),defensin
+keyword (exact),effector
+keyword (exact),excreted
+keyword (exact),fungicide
+keyword (exact),innate immunity
+keyword (exact),lantibiotic
+keyword (exact),plant defense
+keyword (contains),toxin
+text regex,\b(?:antimicrobial|antibacterial|antifungal|antiviral|antiparasitic|antimycobacterial|microbicidal|bactericidal|bacteriolytic|fungicidal|defensin|cathelicidin|bacteriocin|lantibiotic|antibiotic|host[- ]defen[cs]e|innate immunity|pore[- ]forming|membrane[- ]permeabili[sz]ing|antimicrobial peptide|antimicrobial protein|defen[cs]e response to (?:gram|bacteri|fung|virus)|killing of cells of (?:another|other) organism|antimicrobial humoral)\b
+function category,metabolic_enzyme: \b(enzyme|kinase|synthase|synthetase|dehydrogenase|transferase|hydrolase|oxidoreductase|ligase|lyase|isomerase|metabolism)\b
+function category,structural: \b(structural protein|cytoskeleton|cytoskeletal|microtubule|actin|intermediate filament|extracellular matrix)\b
+function category,transport: \b(transporter|transport|permease|ion channel|channel protein|translocase|symporter|antiporter|abc transporter)\b
+function category,housekeeping: \b(ribosomal|translation|transcription|dna replication|dna repair|rna polymerase|chaperone|protein folding|proteasome)\b

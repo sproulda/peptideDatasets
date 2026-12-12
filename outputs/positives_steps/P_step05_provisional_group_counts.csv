@@ -1,0 +1,9 @@
+item,count
+UniProt entries in file,66718
+  created after cutoff (Group 1 candidates),17920
+  Group 2 candidates,26003
+  Group 3 candidates,3448
+"  pre-cutoff, unchanged, not in COMPASS",0
+entries with length 10-100,18524
+  Group 2 candidates in range,6649
+  Group 3 candidates in range,2515

@@ -1,0 +1,12 @@
+quantity,documented,this_run,difference
+"COMPASS final (10-100, standard, unique)",31803,31803,0
+P2 sequences,2603,2603,0
+P3 sequences,6144,6144,0
+P4 sequences,39,39,0
+P2-P3 overlap,124,124,0
+P2-P4 overlap,0,0,0
+P3-P4 overlap,31,31,0
+COMPASS-P4 overlap,8,8,0
+P2+P3+P4 unique,8631,8631,0
+independent extension,8623,8623,0
+COMPASS + independent extension,40426,40426,0

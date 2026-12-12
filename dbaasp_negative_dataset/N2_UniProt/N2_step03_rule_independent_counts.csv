@@ -1,0 +1,9 @@
+rule,entries_flagged_alone
+nonstandard_residues,745
+length,0
+fragments,4062
+amp_keywords,5917
+amp_annotation_text,923
+secreted,8654
+require_function,20644
+require_function_category,18861

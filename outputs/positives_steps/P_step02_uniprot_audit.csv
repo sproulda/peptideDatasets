@@ -1,0 +1,10 @@
+check,value
+records in file,66718
+duplicate accessions dropped,0
+empty sequences,0
+records carrying KW-0929,66718
+missing creation dates,0
+reviewed (Swiss-Prot),3611
+unreviewed (TrEMBL),63107
+with a signal peptide,39029
+length 10-100,18524

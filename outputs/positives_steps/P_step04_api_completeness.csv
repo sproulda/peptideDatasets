@@ -1,0 +1,5 @@
+query,live_UniProt,your_file,match
+All AMP entries (current),66718,66718,True
+Reviewed AMP entries,3611,3611,True
+Created since cutoff,17920,17920,True
+"Reviewed, created since cutoff",92,92,True

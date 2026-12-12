@@ -1,0 +1,10 @@
+variant,unique_sequences
+CURRENT (before clustering),12358
+allow secreted proteins,12725
+no function-category requirement,16225
+no Function [CC] requirement at all,28965
+protein existence = 1 only,1999
+exclude uncharacterized/putative names,12118
+homology cutoff 0.40,10571
+homology cutoff 0.90,13085
+no homology filter,13340

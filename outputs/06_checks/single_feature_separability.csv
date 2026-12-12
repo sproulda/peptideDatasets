@@ -1,0 +1,5 @@
+positives,negatives,length AUC,net_charge AUC,hydrophobic_fraction AUC
+COMPASS,N1,0.77,0.5,0.41
+COMPASS,N2,0.2,0.58,0.53
+test positives,N1,0.99,0.52,0.34
+test positives,N2,0.41,0.59,0.49

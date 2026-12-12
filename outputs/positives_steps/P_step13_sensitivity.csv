@@ -1,0 +1,15 @@
+variant,value
+"P2 if cutoff = 2023-10-01 (creation-date based, unique sequences)",2766
+"P2 if cutoff = 2023-12-01 (creation-date based, unique sequences)",2703
+"P2 if cutoff = 2024-02-01 (creation-date based, unique sequences)",2634
+"P2 if cutoff = 2024-04-01 (creation-date based, unique sequences)",2602
+"P2 if cutoff = 2024-06-01 (creation-date based, unique sequences)",2432
+P2 candidates (creation-date only) with length 10-50,69
+P2 candidates (creation-date only) with length 10-100,2634
+P2 candidates (creation-date only) with length 10-150,4820
+P2 candidates (creation-date only) with length 5-200,7506
+P3 tiers A,34
+P3 tiers A+B,722
+P3 tiers A+B+C,6144
+P3 excluding entries with a signal peptide,1021
+"independent extension, non-redundant",5284

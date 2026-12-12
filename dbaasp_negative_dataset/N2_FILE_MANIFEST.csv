@@ -1,0 +1,27 @@
+step,file,rows,description
+1,N2_UniProt/N2_step01_query_counts.csv,3,Server-side counts for the N2 query universe
+2,N2_UniProt/N2_step02_integrity_checks.csv,4,Basic integrity checks on the download
+3,N2_UniProt/N2_step03_exclusion_vocabulary.csv,19,Exact keyword/regex vocabulary used by the rules
+3,N2_UniProt/N2_step03_rule_independent_counts.csv,8,How many entries each rule flags on its own
+4,N2_UniProt/N2_step04_excluded_nonstandard_residues.csv,745,Removed by rule: non-standard residues
+4,N2_UniProt/N2_step04_excluded_length.csv,0,Removed by rule: length outside 10-100
+4,N2_UniProt/N2_step04_excluded_fragments.csv,3443,Removed by rule: fragment entries
+4,N2_UniProt/N2_step04_excluded_amp_keywords.csv,4922,Removed by rule: AMP-related UniProt keywords
+4,N2_UniProt/N2_step04_excluded_amp_annotation_text.csv,578,Removed by rule: AMP-related annotation text
+4,N2_UniProt/N2_step04_excluded_secreted.csv,2479,Removed by rule: secreted (subcellular location)
+4,N2_UniProt/N2_step04_excluded_require_function.csv,18048,Removed by rule: no Function [CC] annotation
+4,N2_UniProt/N2_step04_excluded_require_function_category.csv,5264,Removed by rule: no recognised non-AMP function category
+4,N2_UniProt/N2_step04_excluded_exact_compass.csv,128,Removed by rule: exact COMPASS sequence
+4,N2_UniProt/N2_step04_excluded_exact_n1.csv,0,Removed by rule: exact N1 sequence
+5,N2_UniProt/N2_step05_duplicate_entries_collapsed.csv,6074,Entries dropped because an identical sequence was kept
+6,N2_UniProt/N2_step06_similarity_bins.csv,3,Candidates by identity-to-COMPASS bin
+6,N2_UniProt/homology_screen/N2_homology_to_COMPASS_all_candidates.csv,13340,Identity to nearest COMPASS positive for every candidate
+7,N2_UniProt/N2_step07_excluded_homology_to_COMPASS.csv,982,Removed: identity to COMPASS >= 0.7
+7,N2_UniProt/N2_step07_cluster_membership.csv,12358,Cluster id and kept flag for every candidate
+8,N2_UniProt/N2_step08_filter_waterfall.csv,14,Entry/sequence counts at every stage
+8,final/N2_final_10_100.csv,8110,FINAL N2 dataset
+8,final/N2_final_pre_redundancy_reduction.csv,12358,N2 before internal clustering
+8,N2_UniProt/N2_step08_length_matching_table.csv,91,Per-length availability for the matched subset
+8,final/N2_final_length_matched_to_COMPASS.csv,7083,Seeded length-matched subset (ratio 1.0)
+9,N2_UniProt/N2_step09_sensitivity.csv,9,Final N2 size under alternative criteria (pre-clustering)
+10,N2_UniProt/N2_step10_property_comparison.csv,3,N2 vs COMPASS property summary and single-feature AUC

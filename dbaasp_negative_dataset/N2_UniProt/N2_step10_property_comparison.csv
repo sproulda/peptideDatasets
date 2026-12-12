@@ -1,0 +1,4 @@
+feature,COMPASS_mean,N2_mean,N2_matched_mean,AUC_COMPASS_vs_N2,AUC_COMPASS_vs_N2_length_matched
+length,43.158,79.602,77.41,0.153,0.17
+net_charge,3.197,1.914,1.915,0.579,0.581
+hydrophobic_fraction,0.387,0.396,0.397,0.49,0.487

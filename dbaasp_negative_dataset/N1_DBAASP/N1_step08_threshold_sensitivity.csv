@@ -1,0 +1,10 @@
+scenario,inactive_sequences_all,after_standard_and_10_100,after_COMPASS_exclusion
+CURRENT,2270,1931,502
+old rule: uncertain species allowed,3585,3074,852
+old rule + unusable ignored,3591,3075,852
+sequence: ignore uncertain records,2318,1958,506
+min inactive species = 1,2751,2316,564
+min inactive species = 3,1729,1465,412
+"active < 10, inactive > 100",2270,1931,502
+"active < 25, inactive > 50",3361,2793,716
+"active < 25, inactive > 200",1296,1135,255

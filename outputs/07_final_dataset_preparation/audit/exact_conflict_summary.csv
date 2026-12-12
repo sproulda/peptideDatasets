@@ -1,0 +1,12 @@
+collection,unique_sequences
+COMPASS primary positives,31803
+"P2/P3/P4 positive union, including COMPASS overlaps",8631
+P2/P3/P4 independent of COMPASS,8623
+"All positive sequences, exact union",40426
+N1 valid before exact-positive removal,2118
+N1 exact-positive conflicts removed,1515
+N1 exact-clean candidates,603
+N2 valid before exact-positive removal,17693
+N2 exact-positive conflicts removed,0
+N1/N2 exact overlap assigned to N1,1
+N2 exact-clean candidates,17692

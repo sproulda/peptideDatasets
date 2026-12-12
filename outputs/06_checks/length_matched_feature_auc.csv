@@ -1,0 +1,5 @@
+positive_set,negative_set,n_matched_positive,n_matched_negative,matched_length_AUC,matched_net_charge_AUC,matched_hydrophobic_fraction_AUC,status
+COMPASS,N1,2118,2118,0.510008863279895,0.4925527048608046,0.4899243723255231,Matched within 10-aa bins
+COMPASS,N2,12903,12903,0.495738668742211,0.5686211381906965,0.46605041465928515,Matched within 10-aa bins
+test_positives_P2_P3_P4,N1,150,150,0.5583111111111111,0.39595555555555556,0.5089111111111111,Matched within 10-aa bins
+test_positives_P2_P3_P4,N2,7794,7794,0.4943033283467033,0.5755692975963231,0.4932002101324924,Matched within 10-aa bins

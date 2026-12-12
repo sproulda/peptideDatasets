@@ -1,0 +1,12 @@
+stage,sequences
+sequences with MIC data,15909
+  classified active,9324
+  classified uncertain,4315
+provisionally inactive,2270
+  removed: non-standard residues,88
+standard residues only (ALL LENGTHS),2182
+  removed: length outside 10-100,251
+"standard, 10-100 aa, unique",1931
+  of which exact COMPASS match,1429
+"FINAL N1 10-100 aa, no COMPASS match",502
+"FINAL N1 all lengths, no COMPASS match",575

@@ -1,0 +1,9 @@
+export,unique_sequences,csv,fasta
+COMPASS_primary,31803,COMPASS_primary.csv,COMPASS_primary.fasta
+new_positive_union,8631,new_positive_union.csv,new_positive_union.fasta
+new_positive_independent,8623,new_positive_independent.csv,new_positive_independent.fasta
+combined_positive,40426,combined_positive.csv,combined_positive.fasta
+N1_exact_clean,603,N1_exact_clean.csv,N1_exact_clean.fasta
+N2_exact_clean,17692,N2_exact_clean.csv,N2_exact_clean.fasta
+N1_homology_conservative,330,N1_homology_conservative.csv,N1_homology_conservative.fasta
+N2_homology_conservative,16268,N2_homology_conservative.csv,N2_homology_conservative.fasta

@@ -1,0 +1,7 @@
+source,raw_records,valid_records,invalid_records,nonstandard_records,outside_10_100_records,unique_valid_sequences,duplicate_excess_records
+COMPASS,75380,31803,43577,2496,41905,31803,0
+P2,2603,2603,0,0,0,2603,0
+P3,6144,6144,0,0,0,6144,0
+P4,39,39,0,0,0,39,0
+N1,2470,2118,352,0,352,2118,0
+N2,17693,17693,0,0,0,17693,0

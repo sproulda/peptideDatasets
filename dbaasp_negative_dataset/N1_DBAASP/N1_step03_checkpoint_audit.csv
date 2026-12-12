@@ -1,0 +1,7 @@
+item,count
+peptides in checkpoint,24867
+peptides with >=1 MIC measurement,19709
+peptides with no MIC measurement,5158
+MIC measurement rows,139030
+distinct sequences with MIC data,15909
+IDs from step 1 missing from checkpoint,0

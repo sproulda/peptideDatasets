@@ -1,0 +1,9 @@
+dataset,role,n,length_mean,net_charge_mean,hydrophobic_frac_mean,gravy_mean,hydrophobic_moment_mean,entropy_bits_mean,length_median,net_charge_median,length_sd
+COMPASS (P1),positive,31803,43.158,3.197,0.387,-0.139,0.715,3.317,34.0,3.0,27.845
+P2 new entries,positive,2603,77.615,2.7,0.36,0.021,0.301,3.949,78.0,3.0,12.359
+P3 newly annotated,positive,6144,71.416,3.598,0.372,0.1,0.349,3.899,68.0,4.0,12.661
+P4 newly reviewed,positive,39,76.128,2.179,0.42,-0.178,0.443,3.768,83.0,0.0,15.735
+N1 measured inactive,negative,502,20.805,4.657,0.404,-0.255,0.933,2.87,18.0,4.0,10.171
+N2 presumed negative,negative,8110,79.602,1.914,0.396,-0.208,0.336,3.829,84.0,1.0,17.169
+Independent extension,positive,8623,73.189,3.335,0.369,0.076,0.335,3.913,74.0,4.0,12.906
+N1 incl. COMPASS matches,negative,1931,22.132,3.589,0.415,-0.148,0.988,2.927,20.0,3.0,12.143

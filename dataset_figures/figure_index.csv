@@ -1,0 +1,46 @@
+figure,caption,file
+01_dataset_sizes,Final sizes of every dataset,/Users/SproulD-Dev/Downloads/dataset_figures/01_dataset_sizes.png
+02_waterfall_N1,N1 construction waterfall,/Users/SproulD-Dev/Downloads/dataset_figures/02_waterfall_N1.png
+02_waterfall_N2,N2 construction waterfall,/Users/SproulD-Dev/Downloads/dataset_figures/02_waterfall_N2.png
+02_waterfall_positives,P2/P3/P4 waterfalls,/Users/SproulD-Dev/Downloads/dataset_figures/02_waterfall_positives.png
+03_length_hist,Length histogram per dataset,/Users/SproulD-Dev/Downloads/dataset_figures/03_length_hist.png
+03_length_ecdf,Length ECDF overlay,/Users/SproulD-Dev/Downloads/dataset_figures/03_length_ecdf.png
+03_length_box,Length boxplots,/Users/SproulD-Dev/Downloads/dataset_figures/03_length_box.png
+03_length_band_heatmap,Length band shares,/Users/SproulD-Dev/Downloads/dataset_figures/03_length_band_heatmap.png
+04_property_distributions,"Property KDEs, four main groups",/Users/SproulD-Dev/Downloads/dataset_figures/04_property_distributions.png
+04_property_means,Property means with CIs,/Users/SproulD-Dev/Downloads/dataset_figures/04_property_means.png
+04_effect_sizes_vs_compass,Cohen's d heatmap,/Users/SproulD-Dev/Downloads/dataset_figures/04_effect_sizes_vs_compass.png
+05_composition_heatmap,Composition heatmap,/Users/SproulD-Dev/Downloads/dataset_figures/05_composition_heatmap.png
+05_composition_vs_compass,Composition log2 ratio vs COMPASS,/Users/SproulD-Dev/Downloads/dataset_figures/05_composition_vs_compass.png
+05_composition_difference_bars,Per-residue composition difference vs COMPASS,/Users/SproulD-Dev/Downloads/dataset_figures/05_composition_difference_bars.png
+06_hexbin_charge_vs_length,hexbin net_charge vs length,/Users/SproulD-Dev/Downloads/dataset_figures/06_hexbin_charge_vs_length.png
+06_hexbin_gravy_vs_charge,hexbin gravy vs net_charge,/Users/SproulD-Dev/Downloads/dataset_figures/06_hexbin_gravy_vs_charge.png
+06_hexbin_moment_vs_hydrophobicity,hexbin hydrophobic_moment vs hydrophobic_frac,/Users/SproulD-Dev/Downloads/dataset_figures/06_hexbin_moment_vs_hydrophobicity.png
+07_pca_small_multiples,PCA small multiples,/Users/SproulD-Dev/Downloads/dataset_figures/07_pca_small_multiples.png
+07_pca_variance,PCA variance explained,/Users/SproulD-Dev/Downloads/dataset_figures/07_pca_variance.png
+08_single_feature_auc,"Single-feature AUC, overall and length-controlled",/Users/SproulD-Dev/Downloads/dataset_figures/08_single_feature_auc.png
+08_classifier_shortcuts,Cross-validated shortcut AUCs,/Users/SproulD-Dev/Downloads/dataset_figures/08_classifier_shortcuts.png
+09_overlap_matrix,Exact overlap matrix and Jaccard,/Users/SproulD-Dev/Downloads/dataset_figures/09_overlap_matrix.png
+09_overlap_combinations,UpSet-style combination counts,/Users/SproulD-Dev/Downloads/dataset_figures/09_overlap_combinations.png
+09_n1_compass_overlap_by_group,"N1/COMPASS overlap share by MIC, species count and length",/Users/SproulD-Dev/Downloads/dataset_figures/09_n1_compass_overlap_by_group.png
+10_identity_hist,Identity-to-COMPASS histograms,/Users/SproulD-Dev/Downloads/dataset_figures/10_identity_hist.png
+10_identity_ecdf,Identity ECDF,/Users/SproulD-Dev/Downloads/dataset_figures/10_identity_ecdf.png
+10_identity_bins,Identity bin shares,/Users/SproulD-Dev/Downloads/dataset_figures/10_identity_bins.png
+10_identity_vs_length,Identity vs length,/Users/SproulD-Dev/Downloads/dataset_figures/10_identity_vs_length.png
+11_positive_support,Evidence and reviewed/precursor shares of new positives,/Users/SproulD-Dev/Downloads/dataset_figures/11_positive_support.png
+11_length_without_signal,Length with/without signal peptide,/Users/SproulD-Dev/Downloads/dataset_figures/11_length_without_signal.png
+11_p3_tiers,P3 tiers and similarity,/Users/SproulD-Dev/Downloads/dataset_figures/11_p3_tiers.png
+12_creation_years,Creation year distribution,/Users/SproulD-Dev/Downloads/dataset_figures/12_creation_years.png
+12_creation_month_profile,Entries per creation month,/Users/SproulD-Dev/Downloads/dataset_figures/12_creation_month_profile.png
+12_compass_coverage_by_month,COMPASS coverage vs creation month,/Users/SproulD-Dev/Downloads/dataset_figures/12_compass_coverage_by_month.png
+12_p2_cutoff_sensitivity,P2 cutoff sensitivity,/Users/SproulD-Dev/Downloads/dataset_figures/12_p2_cutoff_sensitivity.png
+13_compass_activity,COMPASS activity labels,/Users/SproulD-Dev/Downloads/dataset_figures/13_compass_activity.png
+13_compass_sources,COMPASS source organisms,/Users/SproulD-Dev/Downloads/dataset_figures/13_compass_sources.png
+14_n1_classification,N1 classification and reasons,/Users/SproulD-Dev/Downloads/dataset_figures/14_n1_classification.png
+14_n1_measurements,N1 measurement-level overview,/Users/SproulD-Dev/Downloads/dataset_figures/14_n1_measurements.png
+14_n1_species,N1 species classification shares,/Users/SproulD-Dev/Downloads/dataset_figures/14_n1_species.png
+14_n1_final_evidence,N1 final MIC evidence,/Users/SproulD-Dev/Downloads/dataset_figures/14_n1_final_evidence.png
+14_n1_sensitivity,N1 sensitivity,/Users/SproulD-Dev/Downloads/dataset_figures/14_n1_sensitivity.png
+15_n2_overview,N2 overview,/Users/SproulD-Dev/Downloads/dataset_figures/15_n2_overview.png
+15_n2_rules,N2 rule effects,/Users/SproulD-Dev/Downloads/dataset_figures/15_n2_rules.png
+15_n2_sensitivity,N2 sensitivity,/Users/SproulD-Dev/Downloads/dataset_figures/15_n2_sensitivity.png

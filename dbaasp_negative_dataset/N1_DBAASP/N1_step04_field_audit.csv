@@ -1,0 +1,9 @@
+check,count
+rows,139030
+activity numeric,139030
+activity unparseable/missing,0
+"activity carries a relation sign (>,<,...)",0
+concentration field present & numeric,128369
+concentration carries a relation sign,30239
+activity and concentration numbers agree,63119
+activity and concentration numbers DISAGREE,65250

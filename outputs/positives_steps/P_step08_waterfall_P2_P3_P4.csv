@@ -1,0 +1,15 @@
+set,stage,removed,remaining
+P2_new_entries,group members (accessions),0,17880
+P2_new_entries,removed: length_outside_range,14773,3107
+P2_new_entries,removed: nonstandard_residues,7,3100
+P2_new_entries,removed: exact_COMPASS_match,428,2672
+P2_new_entries,collapse identical sequences (accessions -> sequences),69,2603
+P3_newly_annotated,group members (accessions),0,25988
+P3_newly_annotated,removed: length_outside_range,19354,6634
+P3_newly_annotated,removed: nonstandard_residues,29,6605
+P3_newly_annotated,removed: exact_COMPASS_match,0,6605
+P3_newly_annotated,collapse identical sequences (accessions -> sequences),461,6144
+P4_newly_reviewed,group members (accessions),0,973
+P4_newly_reviewed,removed: length_outside_range,933,40
+P4_newly_reviewed,removed: nonstandard_residues,0,40
+P4_newly_reviewed,collapse identical sequences (accessions -> sequences),1,39

@@ -1,0 +1,16 @@
+set,feature,COMPASS_mean,set_mean,AUC_COMPASS_vs_set,AUC_within_length_bins
+P2_new_entries,length,43.158,77.615,0.168,
+P2_new_entries,net_charge,3.197,2.7,0.524,0.504
+P2_new_entries,hydrophobic_fraction,0.387,0.36,0.582,0.534
+P3_newly_annotated,length,43.158,71.416,0.227,
+P3_newly_annotated,net_charge,3.197,3.598,0.455,0.45
+P3_newly_annotated,hydrophobic_fraction,0.387,0.372,0.536,0.467
+P4_newly_reviewed,length,43.158,76.128,0.176,
+P4_newly_reviewed,net_charge,3.197,2.179,0.587,0.766
+P4_newly_reviewed,hydrophobic_fraction,0.387,0.42,0.384,0.179
+independent_extension,length,43.158,73.189,0.21,
+independent_extension,net_charge,3.197,3.335,0.475,0.466
+independent_extension,hydrophobic_fraction,0.387,0.369,0.549,0.486
+extension_nonredundant,length,43.158,74.408,0.199,
+extension_nonredundant,net_charge,3.197,3.122,0.491,0.478
+extension_nonredundant,hydrophobic_fraction,0.387,0.365,0.559,0.498

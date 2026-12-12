@@ -1,0 +1,5 @@
+positive_set,negative_set,n_matched_positive,n_matched_negative,matched_length_AUC,matched_net_charge_AUC,matched_hydrophobic_fraction_AUC,status
+COMPASS,N1,603,603,0.49724704283997373,0.41567727971529855,0.5000398780008196,Exact-positive conflicts removed; length-bin matched
+COMPASS,N2,12902,12902,0.4960664983139295,0.5692766242958947,0.4674478205796936,Exact-positive conflicts removed; length-bin matched
+independent_test_positives,N1,69,69,0.5760344465448435,0.16393614786809493,0.4282713715605965,Exact-positive conflicts removed; length-bin matched
+independent_test_positives,N2,7789,7789,0.49537161949275144,0.5730386933282913,0.4986579201428035,Exact-positive conflicts removed; length-bin matched

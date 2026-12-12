@@ -1,0 +1,7 @@
+group,accessions,in_range
+Group 1 new entries,17880,3107
+Group 2 newly annotated,25988,6634
+Group 3 newly reviewed,973,40
+reviewed 'new' entries that already existed at the cutoff,40,40
+UniSave unverified candidates,123,123
+sequence changed since the cutoff (checked entries),44,44

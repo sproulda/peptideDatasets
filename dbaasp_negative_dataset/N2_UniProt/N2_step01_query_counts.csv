@@ -1,0 +1,4 @@
+query,description,server_count,uniprot_release
+reviewed:true AND NOT keyword:KW-0929,"reviewed, no Antimicrobial keyword, ALL lengths",572462,2026_04
+reviewed:true AND NOT keyword:KW-0929 AND length:[10 TO 100],... length 10-100,55021,2026_04
+reviewed:true AND length:[10 TO 100],"reviewed, ALL (incl. Antimicrobial keyword), length 10-100",57673,2026_04

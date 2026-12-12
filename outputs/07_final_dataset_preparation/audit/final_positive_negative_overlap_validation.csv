@@ -1,0 +1,13 @@
+positive_export,negative_export,exact_shared_sequences
+COMPASS_primary,N1_exact_clean,0
+COMPASS_primary,N2_exact_clean,0
+COMPASS_primary,N1_homology_conservative,0
+COMPASS_primary,N2_homology_conservative,0
+new_positive_independent,N1_exact_clean,0
+new_positive_independent,N2_exact_clean,0
+new_positive_independent,N1_homology_conservative,0
+new_positive_independent,N2_homology_conservative,0
+combined_positive,N1_exact_clean,0
+combined_positive,N2_exact_clean,0
+combined_positive,N1_homology_conservative,0
+combined_positive,N2_homology_conservative,0

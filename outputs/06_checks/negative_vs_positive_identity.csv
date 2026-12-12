@@ -1,0 +1,5 @@
+negative set,compared with,<40%,40-70%,70-90%,>=90%,total,% at >=70%
+N1,COMPASS (train positives),567,158,121,1624,2470,70.6
+N1,P2+P3+P4 (test positives),1905,424,73,68,2470,5.7
+N2,COMPASS (train positives),13754,2750,899,290,17693,6.7
+N2,P2+P3+P4 (test positives),17273,413,6,1,17693,0.0

@@ -1,0 +1,15 @@
+stage,removed,remaining,rule
+loaded from cache,0,55021,
+after removing non-standard residues,745,54276,nonstandard_residues
+after removing length outside 10-100,0,54276,length
+after removing fragment entries,3443,50833,fragments
+after removing AMP-related UniProt keywords,4922,45911,amp_keywords
+after removing AMP-related annotation text,578,45333,amp_annotation_text
+after removing secreted (subcellular location),2479,42854,secreted
+after removing no Function [CC] annotation,18048,24806,require_function
+after removing no recognised non-AMP function category,5264,19542,require_function_category
+after removing exact COMPASS sequence,128,19414,exact_compass
+after removing exact N1 sequence,0,19414,exact_n1
+after collapsing exact duplicate sequences,6074,13340,dedupe
+after removing identity to COMPASS >= 0.7,982,12358,homology
+after clustering at 0.9 identity (FINAL N2),4248,8110,cluster

@@ -1,0 +1,7 @@
+comparison,total_reported_pairs,very_high_identity_and_coverage,high_identity_broad_coverage,moderate_identity_broad_coverage,high_local_identity_low_coverage,unique_query_sequences_with_high_broad_hits
+COMPASS_internal,13450835,168052,813890,3427803,511181,27946
+new_positives_vs_COMPASS,7519863,5022,101675,961611,70615,5214
+new_positives_internal,9734484,59761,448114,2029102,43994,7314
+N1_vs_all_positives,59109,238,6943,15499,6432,273
+N2_vs_all_positives,1945114,458,3501,52695,36895,1424
+N1_vs_N2,5212,1,12,94,255,4

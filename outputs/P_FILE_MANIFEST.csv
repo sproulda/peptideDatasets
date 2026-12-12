@@ -1,0 +1,39 @@
+step,file,rows,description
+1,positives_steps/P_step01_P1a_compass_with_uniprot_id.csv,47550,COMPASS records that carry a UniProt accession (P1a)
+1,positives_steps/P_step01_P1_waterfall.csv,6,COMPASS cleaning waterfall -> P1
+1,positives_final/P1_COMPASS_final_10_100.csv,31803,"P1: COMPASS reference (standard, 10-100, unique)"
+2,positives_steps/P_step02_uniprot_audit.csv,9,Audit of the local UniProt KW-0929 file
+3,positives_steps/P_step03_creation_month_profile.csv,293,Entries created per month and share found in COMPASS
+3,positives_steps/P_step03_cutoff_check.csv,1,Cutoff sanity check
+4,positives_steps/P_step04_api_completeness.csv,4,Local file vs live UniProt counts
+5,positives_steps/P_step05_provisional_group_counts.csv,8,Provisional group sizes
+6,positives_steps/P_step06_unisave_results.csv,9181,State at the cutoff for every resolved candidate
+6,positives_steps/P_step06_unisave_failed.csv,123,Candidates whose UniSave lookup failed (excluded from P3/P4)
+7,positives_steps/P_step07_group_summary.csv,6,Final group sizes after UniSave
+7,positives_steps/P_step07_amp_at_cutoff_missing_from_compass.csv,47,Pre-cutoff AMP entries absent from COMPASS (not used as positives)
+7,positives_steps/P_step07_sequence_changed.csv,44,Entries whose sequence differs from the cutoff-date version
+7,master_table_v2.csv,66718,Master table: one row per accession with every flag
+8,positives_steps/P_step08_P2_new_entries_excluded_length_outside_range.csv,14773,P2_new_entries: removed - length_outside_range
+8,positives_steps/P_step08_P2_new_entries_excluded_nonstandard_residues.csv,7,P2_new_entries: removed - nonstandard_residues
+8,positives_steps/P_step08_P2_new_entries_excluded_exact_COMPASS_match.csv,428,P2_new_entries: removed - exact_COMPASS_match
+8,positives_steps/P_step08_P3_newly_annotated_excluded_length_outside_range.csv,19354,P3_newly_annotated: removed - length_outside_range
+8,positives_steps/P_step08_P3_newly_annotated_excluded_nonstandard_residues.csv,29,P3_newly_annotated: removed - nonstandard_residues
+8,positives_steps/P_step08_P4_newly_reviewed_excluded_length_outside_range.csv,933,P4_newly_reviewed: removed - length_outside_range
+8,positives_steps/P_step08_waterfall_P2_P3_P4.csv,14,Per-set filtering waterfall
+9,positives_steps/P_step09_overlap_matrix.csv,4,Exact-sequence overlaps (diagonal = set size)
+10,positives_steps/P_step10_overlap_with_negatives.csv,5,Exact overlap of positives with N1/N2
+11,positives_steps/P_step11_similarity_bins.csv,4,Positives by identity bin to the nearest COMPASS sequence
+11,positives_steps/P_step11_identity_to_compass_all.csv,8631,Identity to nearest COMPASS sequence for every positive
+12,positives_steps/P_step12_support_summary.csv,5,Evidence level and precursor share per positive set
+12,positives_final/P3_tiered.csv,6144,P3 with confidence tier
+12,positives_final/P3_manual_review_sample.csv,30,15 random unreviewed P3 entries per tier for manual review (fill is_real_AMP)
+13,positives_steps/P_step13_cluster_membership.csv,8623,Cluster membership of the independent extension
+13,positives_steps/P_step13_property_comparison.csv,15,Property comparison with COMPASS (overall and length-controlled)
+13,positives_steps/P_step13_sensitivity.csv,14,"Sensitivity of set sizes to cutoff, length range, tiers"
+14,positives_final/P2_new_entries.csv,2603,Final P2_new_entries
+14,positives_final/P3_newly_annotated.csv,6144,Final P3_newly_annotated
+14,positives_final/P4_newly_reviewed.csv,39,Final P4_newly_reviewed
+14,positives_final/P_independent_extension.csv,8623,Independent extension = (P2+P3+P4) minus exact COMPASS
+14,positives_final/P_independent_extension_nonredundant.csv,5284,"Extension, one representative per 0.9 identity cluster"
+14,positives_final/P_all_positives_with_provenance.csv,40426,Every positive sequence with set-membership flags
+14,positives_steps/P_step14_reconciliation_with_documented_numbers.csv,11,This run vs numbers in the methods page

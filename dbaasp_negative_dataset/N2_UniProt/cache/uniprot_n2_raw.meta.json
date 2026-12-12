@@ -1,0 +1,30 @@
+{
+  "release": "2026_04",
+  "release_date": "04-November-2026",
+  "fields": [
+    "accession",
+    "id",
+    "protein_name",
+    "gene_names",
+    "organism_name",
+    "length",
+    "sequence",
+    "keyword",
+    "cc_function",
+    "go",
+    "cc_subcellular_location",
+    "protein_existence",
+    "fragment",
+    "annotation_score",
+    "ft_signal",
+    "ft_transmem",
+    "date_created",
+    "date_modified",
+    "ec",
+    "cc_similarity",
+    "organism_id"
+  ],
+  "query": "reviewed:true AND NOT keyword:KW-0929 AND length:[10 TO 100]",
+  "downloaded_utc": "2026-12-02T07:01:00",
+  "sha256": "550b683b8f0c3fe9b3cf6709f934869be31421b781234181373fe60705b2247e"
+}

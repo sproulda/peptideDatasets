@@ -1,0 +1,8 @@
+check,value,status,interpretation
+N1: exact overlap with any positive set,1515,REVIEW,Remove from a global negative set or retain as an assay-context conflict; known positive sequences should not be treated as universally inactive.
+N2: exact overlap with any positive set,0,PASS,No exact positive overlap found after valid-sequence filtering.
+Exact overlap between N1 and N2,1,REVIEW,Keep provenance and avoid counting shared sequences twice.
+Source hygiene issues in original source rows,44753,REVIEW,Inspect sequence_hygiene_actual.csv and resolve or document the source-level issues before freezing datasets.
+Largest raw single-feature |AUC - 0.5|,0.492,REVIEW,"Strongest shortcut: comparison 2, feature length_AUC. Large deviations indicate that a simple feature may distinguish the sets without learning meaningful sequence representations."
+Largest length-matched non-length feature |AUC - 0.5|,0.104,PASS,"Strongest remaining feature: comparison 2, feature matched_net_charge_AUC. Length matching reduces one obvious confound, but does not control every sequence-distribution difference."
+Date metadata available across all required sources,"Missing dates: COMPASS, N1, N2",NOT AVAILABLE,Do not claim temporal validation; use a sequence-cluster-aware split or obtain reliable dates for the missing sources.

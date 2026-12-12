@@ -1,0 +1,8 @@
+check,value,status
+Exact overlap between any negative and any positive set,1515.0,FAIL
+"Non-standard residues, duplicates or out-of-range lengths in any set",352.0,REVIEW
+N1 sequences at >=90% identity to COMPASS (train positives),1624.0,REVIEW
+N1 sequences at >=90% identity to P2+P3+P4 (test positives),68.0,REVIEW
+N2 sequences at >=90% identity to COMPASS (train positives),290.0,REVIEW
+N2 sequences at >=90% identity to P2+P3+P4 (test positives),1.0,REVIEW
+Largest single-feature separability |AUC - 0.5| (review above 0.2),0.49,REVIEW

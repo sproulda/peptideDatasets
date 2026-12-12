@@ -1,0 +1,7 @@
+stage,removed,remaining
+COMPASS records,0,75380
+"records with a UniProt accession (P1a, informational)",0,47550
+empty sequence,0,75380
+non-standard residues,2496,72884
+length outside 10-100,41081,31803
+duplicate sequences,0,31803

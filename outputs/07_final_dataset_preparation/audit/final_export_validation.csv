@@ -1,0 +1,9 @@
+export,csv_rows,unique_sequences,duplicate_sequences,fasta_records,csv_fasta_sequence_mismatch,invalid_alphabet,invalid_length,status
+COMPASS_primary,31803,31803,0,31803,0,0,0,PASS
+new_positive_union,8631,8631,0,8631,0,0,0,PASS
+new_positive_independent,8623,8623,0,8623,0,0,0,PASS
+combined_positive,40426,40426,0,40426,0,0,0,PASS
+N1_exact_clean,603,603,0,603,0,0,0,PASS
+N2_exact_clean,17692,17692,0,17692,0,0,0,PASS
+N1_homology_conservative,330,330,0,330,0,0,0,PASS
+N2_homology_conservative,16268,16268,0,16268,0,0,0,PASS

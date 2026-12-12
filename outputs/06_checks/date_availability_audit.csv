@@ -1,0 +1,7 @@
+source,date_column,records,valid_dates,date_coverage_pct,earliest_date,latest_date,before_cutoff,on_or_after_cutoff,status
+COMPASS,,75380,0,0.0,,,,,No date column found
+P2,entry_created,2603,2603,100.0,2024-03-27,2026-09-02,0.0,2603.0,Date column found
+P3,entry_created,6144,6144,100.0,1992-05-01,2026-11-04,6113.0,31.0,Date column found
+P4,entry_created,39,39,100.0,2024-03-27,2026-11-04,0.0,39.0,Date column found
+N1,,2470,0,0.0,,,,,No date column found
+N2,,17693,0,0.0,,,,,No date column found

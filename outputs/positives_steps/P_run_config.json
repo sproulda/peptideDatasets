@@ -1,0 +1,43 @@
+{
+  "run_utc": "2026-12-02T10:38:38+00:00",
+  "cutoff": "2024-02-01",
+  "keyword": "KW-0929",
+  "length": [
+    10,
+    100
+  ],
+  "use_all_compass_sequences": true,
+  "keep_unverified": false,
+  "unisave_candidates": 9181,
+  "unisave_ok": 9058,
+  "unisave_missing": 123,
+  "homology_bins": [
+    0.4,
+    0.7,
+    0.9
+  ],
+  "cluster": [
+    0.9,
+    0.8
+  ],
+  "mmseqs_version": "ae60ef6964f3de689139bcfe290d9fad18f70b06",
+  "seed": 42,
+  "python": "3.15.0",
+  "pandas": "3.0.6",
+  "uniprot_file_sha256": "2c08f875977589cf9ca36ab46b8e2b57e117791e1338e6f6c9b718cfbcbaf2f4",
+  "compass_file_sha256": "314c94030124a8c303b57aeb9fd298c72cf485397fd1e6762f4ac92afb47c407",
+  "counts": {
+    "COMPASS final (10-100, standard, unique)": 31803,
+    "P2 sequences": 2603,
+    "P3 sequences": 6144,
+    "P4 sequences": 39,
+    "P2-P3 overlap": 124,
+    "P2-P4 overlap": 0,
+    "P3-P4 overlap": 31,
+    "COMPASS-P4 overlap": 8,
+    "P2+P3+P4 unique": 8631,
+    "independent extension": 8623,
+    "COMPASS + independent extension": 40426
+  },
+  "final_extension_sha256": "98485004db874741780591b613cfb4f329f6ed5c70ef43f142720216fa3311fe"
+}
